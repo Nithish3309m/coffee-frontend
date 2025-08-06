@@ -1,0 +1,248 @@
+body {
+  background-color: #EFEBE9;;
+  color: #5D4037;
+  font-family: 'Merriweather', serif;
+}
+
+h1, h2 {
+  color: #3E2723;
+}
+
+.navbar {
+  background-color: #955108f0 !important;
+}
+
+.navbar-brand, .nav-link {
+  color: #D7CCC8 !important;
+}
+
+.nav-link:hover {
+  color: #FFFFFF !important;
+}
+
+.btn-primary {
+  background-color: #6D4C41;
+  border-color: #6D4C41;
+}
+
+.btn-primary:hover {
+  background-color: #4E342E;
+  border-color: #4E342E;
+}
+
+
+.offcanvas {
+  background-color: #7c331979; /* Light coffee cream */
+  color: #3E2723; /* Mocha text */
+}
+
+.offcanvas-header {
+  background-color: #4e342e7d; /* Dark roast */
+  color: #FFFFFF;
+}
+
+.offcanvas-title {
+  color: #FFFFFF;
+  font-weight: bold;
+}
+
+.offcanvas .btn-close {
+  filter: invert(1); /* Makes the close button white */
+}
+
+.offcanvas .nav-link {
+  color: #3E2723;
+}
+
+.offcanvas .nav-link:hover {
+  color: #6D4C41;
+}
+
+
+/* Hero section*/
+
+
+
+
+
+
+.text-truncate-multiline {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* Show only 3 lines */
+  -webkit-box-orient: vertical;
+}
+.hover-shadow:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+  transform: scale(1.01);
+  transition: 0.3s ease;
+}
+
+.product-card {
+  transition: all 0.3s ease;
+  background: #fff;
+  min-height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-img-wrapper {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #f9f9f9;
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.product-desc {
+  height: 3.2em; /* approx 2 lines */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.price-tag {
+  font-size: 1.1rem;
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top-color: #4b4b4b;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+
+/* Overall page background */
+.home-page {
+  background-color: #f5efe6; /* Light coffee/latte */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #4b2c20;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 60vh;
+  background: linear-gradient(135deg, #4b2c20, #7f5539);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-btn {
+  background-color: #a47148;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #7f5539;
+  color: white;
+}
+
+/* Section Titles */
+.section-title {
+  color: #5a3c2e;
+  font-weight: 700;
+}
+
+/* Featured Products Section */
+.featured-products-section {
+  padding: 3rem 0;
+  background-color: #fffaf3; /* Creamy beige */
+}
+
+/* Category Section */
+.category-section {
+  padding: 3rem 0;
+  background-color: #f5efe6;
+}
+
+.category-box {
+  background-color: #fffaf3;
+  padding: 1.5rem 1rem;
+  box-shadow: 0 4px 8px rgba(75, 44, 32, 0.15);
+  border-radius: 12px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-icon {
+  font-size: 48px;
+  color: #a47148;
+}
+
+/* Promo Banner */
+.promo-banner {
+  background-color: #5a3c2e; /* deeper coffee brown */
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  background-color: #fff8ed;
+  color: #4b2c20;
+}
+
+.newsletter-input {
+  border-radius: 20px;
+  border: none;
+  padding: 10px 15px;
+  max-width: 300px;
+  box-shadow: 0 0 8px rgba(164, 113, 72, 0.3);
+}
+
+.newsletter-btn {
+  background-color: #ffc107; /* warm accent */
+  border: none;
+  color: #4b2c20;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  background-color: #e6ac00;
+  color: #3b2600;
+}
